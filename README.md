@@ -55,7 +55,7 @@ Spam_GUI_Project/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/spam-email-classifier.git
+git clone https://github.com/alishba-ai-art/spam-email-classifier.git
 ```
 
 ---
