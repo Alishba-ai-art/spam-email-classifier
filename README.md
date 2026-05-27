@@ -118,3 +118,20 @@ Developed by Alishba Akbar
 # License
 
 This project is for educational purposes.
+# 📸 Screenshots
+
+## Home Interface
+
+![Home UI](screenshots/home.jpeg)
+
+---
+
+## Spam Detection Example
+
+![Spam Detection](screenshots/spam.jpeg)
+
+---
+
+## Safe Email Detection
+
+![Safe Detection](screenshots/safe.jpeg)
